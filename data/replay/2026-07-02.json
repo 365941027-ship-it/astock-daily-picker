@@ -1,1 +1,1 @@
-{"date":"2026-07-02","pool":0,"priority":[],"strong":[],"excluded":[]}
+{"date":"2026-07-02","pool":2,"priority":[],"strong":[],"excluded":[{"code":"600825","name":"新华传媒","close":4.88,"pct_chg":-1.81,"turnover":null,"amount":133539058.0,"structure":"","score":0.0,"category":"优先观察","note":"","risks":[],"reasons":["当日未收红"]},{"code":"600185","name":"珠免集团","close":4.58,"pct_chg":-0.22,"turnover":null,"amount":105218172.0,"structure":"","score":0.0,"category":"优先观察","note":"","risks":[],"reasons":["当日未收红","未站上20日线","MACD未在0轴上方且未金叉/柱体改善"]}]}

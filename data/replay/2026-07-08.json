@@ -1,1 +1,1 @@
-{"date":"2026-07-08","pool":0,"priority":[],"strong":[],"excluded":[]}
+{"date":"2026-07-08","pool":2,"priority":[],"strong":[],"excluded":[{"code":"600185","name":"珠免集团","close":4.4,"pct_chg":1.15,"turnover":null,"amount":84979840.0,"structure":"","score":0.0,"category":"优先观察","note":"","risks":[],"reasons":["未站上20日线","MACD未在0轴上方且未金叉/柱体改善","KDJ无金叉且未拐头"]},{"code":"600825","name":"新华传媒","close":4.65,"pct_chg":-1.27,"turnover":null,"amount":52088370.0,"structure":"","score":0.0,"category":"优先观察","note":"","risks":[],"reasons":["当日未收红","未站上20日线","MACD未在0轴上方且未金叉/柱体改善"]}]}
