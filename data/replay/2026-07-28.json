@@ -1,1 +1,1 @@
-{"date":"2026-07-28","pool":0,"priority":[],"strong":[],"excluded":[]}
+{"date":"2026-07-28","pool":2,"priority":[],"strong":[],"excluded":[{"code":"000831","name":"中国稀土","close":46.78,"pct_chg":-2.66,"turnover":null,"amount":792095754.0,"structure":"","score":0.0,"category":"优先观察","note":"","risks":[],"reasons":["当日未收红","未站上20日线","MACD未在0轴上方且未金叉/柱体改善","KDJ无金叉且未拐头"]},{"code":"603221","name":"爱丽家居","close":16.94,"pct_chg":10.0,"turnover":null,"amount":13435114.0,"structure":"","score":0.0,"category":"优先观察","note":"","risks":[],"reasons":["KDJ无金叉且未拐头"]}]}
